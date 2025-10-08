@@ -1,5 +1,7 @@
-let userName: string = "Віктор";
-let age: number = 20;
-let isStudent: boolean = true;
+const userName: string = "Андрій";
+const userAge: number = 25;
+const isStudent: boolean = true;
 
-console.log(`Ім'я: ${name}, Вік: ${age}, Студент: ${isStudent}`);
+console.log(`Ім'я: ${userName}`);
+console.log(`Вік: ${userAge}`);
+console.log(`Студент: ${isStudent}`);
